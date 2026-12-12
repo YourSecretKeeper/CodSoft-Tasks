@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daylist — To-do</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top"><a class="brand" href="#">daylist<span>.</span></a><span class="date" id="today"></span></header>
+    <section class="intro"><p class="eyebrow">YOUR PERSONAL SPACE</p><h1>Make room for<br><em>what matters.</em></h1><p class="muted">A little progress, every day.</p></section>
+    <section class="panel">
+      <form id="taskForm" class="add-form"><input id="taskInput" type="text" placeholder="What needs to get done?" maxlength="100" required><button class="primary" type="submit">Add task +</button></form>
+      <div class="stats"><div><strong id="totalCount">0</strong><span>Total</span></div><div><strong id="pendingCount">0</strong><span>Pending</span></div><div><strong id="completedCount">0</strong><span>Completed</span></div></div>
+      <div class="toolbar"><input id="searchInput" type="search" placeholder="Search tasks…"><select id="filterSelect" aria-label="Filter tasks"><option value="all">All tasks</option><option value="pending">Pending</option><option value="completed">Completed</option></select></div>
+      <ul id="taskList" class="task-list"></ul><p id="emptyState" class="empty">No tasks here yet. Add one above.</p>
+    </section>
+    <footer>Saved automatically on this device.</footer>
+  </main>
+</body></html>
